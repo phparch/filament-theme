@@ -21,19 +21,6 @@ Orange text uses `primary-700` on light backgrounds and `primary-400` in dark mo
 
 ## Installation
 
-Until the package is on Packagist, add the repository to the site's `composer.json`:
-
-```json
-"repositories": [
-    {
-        "type": "vcs",
-        "url": "https://github.com/phparch/filament-theme"
-    }
-]
-```
-
-Then:
-
 ```bash
 composer require phparch/filament-theme
 php artisan filament:assets
@@ -93,7 +80,7 @@ CI does the same on every push (`.github/workflows/tests.yml`).
 
 ### Releasing
 
-Tag a version (`git tag v1.0.0 && git push --tags`); sites then require `phparch/filament-theme:^1.0`.
+Tag a version (`git tag v1.0.1 && git push --tags`). Packagist picks up new tags from GitHub automatically.
 
 ## License
 
