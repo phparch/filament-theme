@@ -1,0 +1,44 @@
+{
+    "name": "phparch/filament-theme",
+    "description": "The PHP Architect theme for Filament panels: brand orange headings, rules and buttons, in a full or light style.",
+    "type": "library",
+    "license": "proprietary",
+    "keywords": ["filament", "filament-plugin", "theme", "php-architect"],
+    "authors": [
+        {
+            "name": "PHP Architect",
+            "homepage": "https://www.phparch.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "filament/filament": "^4.0|^5.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^10.0|^11.0",
+        "pestphp/pest": "^3.0|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PhpArch\\FilamentTheme\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PhpArch\\FilamentTheme\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "format": "pint"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
