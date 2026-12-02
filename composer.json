@@ -2,7 +2,7 @@
     "name": "phparch/filament-theme",
     "description": "The PHP Architect theme for Filament panels: brand orange headings, rules and buttons, in a full or light style.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "keywords": ["filament", "filament-plugin", "theme", "php-architect"],
     "authors": [
         {

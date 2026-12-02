@@ -21,13 +21,13 @@ Orange text uses `primary-700` on light backgrounds and `primary-400` in dark mo
 
 ## Installation
 
-The repository is private, so add it to the site's `composer.json` first:
+Until the package is on Packagist, add the repository to the site's `composer.json`:
 
 ```json
 "repositories": [
     {
         "type": "vcs",
-        "url": "git@github.com:phparch/filament-theme.git"
+        "url": "https://github.com/phparch/filament-theme"
     }
 ]
 ```
@@ -37,12 +37,6 @@ Then:
 ```bash
 composer require phparch/filament-theme
 php artisan filament:assets
-```
-
-Composer needs access to the repository: an SSH key on the machine, or a GitHub token in `COMPOSER_AUTH` / `auth.json` for CI and deploys:
-
-```json
-{ "github-oauth": { "github.com": "<token with read access to phparch/filament-theme>" } }
 ```
 
 Laravel apps that run `php artisan filament:upgrade` after `composer update` (the Filament default) publish the stylesheets automatically. Otherwise run `php artisan filament:assets` after every update of the package.
@@ -100,3 +94,7 @@ CI does the same on every push (`.github/workflows/tests.yml`).
 ### Releasing
 
 Tag a version (`git tag v1.0.0 && git push --tags`); sites then require `phparch/filament-theme:^1.0`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
